@@ -687,7 +687,7 @@ textarea.ta:focus{border-color:var(--gold)}
 
 <!-- MERCADO -->
 <div id="smercado" class="screen">
-  <div class="phdr"><button class="back" onclick="goSec('home')">←</button><div><h1>Mercado SC</h1><p>Dados Q1/2026</p></div></div>
+  <div class="phdr"><button class="back" onclick="goSec('home')">←</button><div><h1>Mercado SC</h1><p>Dados Q3/2026</p></div></div>
   <div class="mc" id="mkt-content"></div>
 </div>
 
@@ -1285,7 +1285,7 @@ var PIL = [
   {id:'merc',icon:'🏖️',title:'Mercado',sub:'Conheça seu território',
    insights:[
     {t:'Litoral SC — mercado estrutural',d:'SC tem demanda contínua de gaúchos, paranaenses e paulistas. Não é moda — é migração permanente.'},
-    {t:'Selic em queda favorece',d:'Com Selic em 14,50% e tendência de corte, o crédito imobiliário fica mais acessível. Argumento concreto.'},
+    {t:'Selic em queda favorece',d:'Com Selic em 14,00% e quarto corte seguido do Copom, o crédito imobiliário fica mais acessível. Argumento concreto.'},
     {t:'Barra Velhá e Porto Belo',d:'Valorização acima de 25% ao ano. Janela de compra antes da consolidação do mercado.'},
     {t:'Especialização vale mais',d:'Corretor especialista em um produto ou bairro fechá 60% mais rápido que o generalista. Escolhá seu nicho.'}
    ],
@@ -1649,7 +1649,7 @@ window.checkinMeta = window.salvarCheckinMeta;
 // ── SCRIPTS DE OBJEÇÃO ──
 var OBJ = [
   {título:'Preço está alto demais',scripts:{D:'Nessa região, imóveis similares valorizaram acima de 15% nos últimos 12 meses. O preço de hoje é o melhor negócio que você vai fazer — amanhã vai custar mais.',I:'Sabe que eu entendo essa sensação? Mas olhá o que aconteceu com o Carlos, que achava o mesmo — ele comprou, e 2 anos depois me ligou agradecendo porque o imóvel valorizou muito.',S:'Vamos sentar juntos e analisar: o que você está comparando? Cada imóvel tem um contexto diferente, e quero garantir que você tome a melhor decisão.',C:'Vou te mandar uma comparação: 5 imóveis similares na região, com preço por m², tempo no mercado e histórico de valorização. Com esses dados, você avalia com precisão.'}},
-  {título:'Os juros estão muito altos',scripts:{D:'A Selic está em 14,50% com tendência de novos cortes — ciclo de queda confirmado. Quem compra agora trava o preço do imóvel. Quando os juros baixarem mais, pode refinanciar.',I:'Os compradores espertos aproveitaram agora porque tinham menos concorrência. Quando os juros caírem de vez, o preço sobe e vai ter fila.',S:'Vamos fazer juntos uma simulação real de financiamento para o seu caso? Assim você vê exatamente quanto seria a parcela e decide com segurança.',C:'Vou te mostrar: custo total do financiamento hoje vs histórico de valorização do imóvel vs rendimento de renda fixa. Os números falam por si.'}},
+  {título:'Os juros estão muito altos',scripts:{D:'A Selic caiu para 14,00% — quarto corte seguido do Copom, ciclo de queda confirmado. Quem compra agora trava o preço do imóvel. Quando os juros baixarem mais, pode refinanciar.',I:'Os compradores espertos aproveitaram agora porque tinham menos concorrência. Quando os juros caírem de vez, o preço sobe e vai ter fila.',S:'Vamos fazer juntos uma simulação real de financiamento para o seu caso? Assim você vê exatamente quanto seria a parcela e decide com segurança.',C:'Vou te mostrar: custo total do financiamento hoje vs histórico de valorização do imóvel vs rendimento de renda fixa. Os números falam por si.'}},
   {título:'Preciso falar com meu cônjuge',scripts:{D:'Quando você consegue agendar para vocês dois virem juntos? Posso segurar o imóvel por 48 horas.',I:'Que tal vocês dois virem tomar um café comigo? Quando o casal decide junto é mais especial e respondo todas as dúvidas ao mesmo tempo.',S:'Quais são as principais preocupações que ele ou ela pode ter? Assim me preparo para responder da melhor forma quando vocês vierem.',C:'Vou preparar uma apresentação com todos os dados técnicos e simulações para que vocês análisem juntos com calma.'}},
   {título:'Preciso pensar melhor',scripts:{D:'O que específicamente está travando a decisão? Às vezes é uma dúvida concreta que consigo resolver agora mesmo.',I:'O que te encantou no imóvel? E o que está dando aquela sensação de hesitação? Quero entender para te ajudar a se sentir seguro.',S:'Em uma escala de 1 a 10, quanto esse imóvel atende ao que você procura? Isso me ajuda a entender onde focar.',C:'Posso te enviar um documento com específicações técnicas, documentação do imóvel e análise de mercado comparativa.'}},
   {título:'Não é o momento certo',scripts:{D:'Qual seria o momento certo? Porque enquanto você espera, outros compradores estão agindo e o preço continua subindo.',I:'Eu ouço isso com frequência — e depois me ligam dizendo que queriam ter comprado antes. O que está travando o timing?',S:'Qual seria o cenário ideal para você se sentir confortável em avançar? Quero entender o que faria o momento ficar certo.',C:'Quais critérios precisariam estar atendidos? Taxa de juros, entrada, situação profissional? Me diz e te aviso quando esse cenário se apróximar.'}},
@@ -1730,7 +1730,7 @@ var CENS = [
   {nivel:'★★★',título:'Cliente quer esperar os juros baixarem',desc:'Um comprador qualificado, com entrada disponível, diz que prefere esperar a Selic cair antes de financiar. Como você responde sem perder a venda?',opts:[{t:'Concordar e dizer que vai entrar em contato quando os juros melhorarem mais',c:false,fb:'Você abdicou da venda. O cliente vai comprar com outro corretor assim que os juros caírem — ou o preço do imóvel vai subir antes disso.'},{t:'Mostrar que o preço do imóvel sobe enquanto ele espera, e que pode refinanciar quando os juros caírem',c:true,fb:'Raciocínio financeiro completo: o custo de esperar é a valorização perdida. Quem compra agora trava o preço; quando os juros caírem, pode refinanciar.'},{t:'Dizer que os juros não vão cair tão cedo',c:false,fb:'Você não pode prever o futuro — e o cliente sabe disso. Perda de credibilidade imédiata.'}]},
   {nivel:'★★★',título:'Casal indeciso — cônjuge não compareceu',desc:'Um cliente veio sozinho 4 vezes. Está apaixonado pelo imóvel, mas a esposa ainda não viu e é ela quem decide. Você tem apenas mais uma janela. O que você faz?',opts:[{t:'Enviar fotos e vídeos para o cliente encaminhar à esposa',c:false,fb:'Delegar a apresentação para o cliente é a forma mais rápida de perder o controle da negociação.'},{t:'Propor uma visita exclusiva à esposa com experiência personalizada',c:true,fb:'A esposa é a tomadora de decisão real. Criar uma experiência personalizada para ela transforma a dinâmica.'},{t:'Pressionar o cliente a fechar antes sem a esposa',c:false,fb:'Venda sem o cônjuge quase sempre gera cancelamento ou conflito.'}]},
   {nivel:'★★★',título:'Cliente com proposta 20% abaixo — proprietário inflexível',desc:'Um cliente fez uma proposta 20% abaixo do preço. O proprietário disse que não sai por menos de 5% de desconto. A negociação está travada. O que você faz?',opts:[{t:'Dizer ao cliente que o proprietário não aceita e encerrar a negociação',c:false,fb:'Você desistiu antes de tentar. Corretores de elite encontram saídas criativas.'},{t:'Trabalhar dos dois lados: ajudar o cliente a entender o valor real do imóvel e o proprietário a entender o custo de perder um comprador qualificado agora',c:true,fb:'Negociação bilateral é a essência do trabalho do corretor.'},{t:'Dizer ao proprietário que vai perder a venda e aceitar a proposta do cliente',c:false,fb:'Forçar o proprietário viola sua relação de confiança com ele.'}]},
-  {nivel:'★★★★',título:'Investidor comparando retorno com renda fixa',desc:'Um investidor diz: Com a Selic em 14,50%, meu dinheiro rende mais na renda fixa do que em imóvel. Por que eu compraria agora? Como você responde técnicamente?',opts:[{t:'Dizer que imóvel sempre valoriza e que renda fixa é arriscada',c:false,fb:'Mentira técnica. Renda fixa com Selic em 14,50% é segura e líquida. Investidor experiente vai saber.'},{t:'Apresentar o retorno combinado: aluguel por temporada (12-18% a.a.) mais valorização histórica (10-15% a.a.) vs Selic real após IR e inflação',c:true,fb:'O retorno real da Selic após IR (22,5%) e inflação é de ~7,3% a.a. O imóvel no litoral SC com aluguel de temporada pode superar isso.'},{t:'Concordar que renda fixa é melhor agora e sugerir que ele espere os juros caírem',c:false,fb:'Você perdeu a venda sem lutar.'}]},
+  {nivel:'★★★★',título:'Investidor comparando retorno com renda fixa',desc:'Um investidor diz: Com a Selic em 14,00%, meu dinheiro rende mais na renda fixa do que em imóvel. Por que eu compraria agora? Como você responde técnicamente?',opts:[{t:'Dizer que imóvel sempre valoriza e que renda fixa é arriscada',c:false,fb:'Mentira técnica. Renda fixa com Selic em 14,00% é segura e líquida. Investidor experiente vai saber.'},{t:'Apresentar o retorno combinado: aluguel por temporada (12-18% a.a.) mais valorização histórica (10-15% a.a.) vs Selic real após IR e inflação',c:true,fb:'O retorno real da Selic após IR (22,5%) e inflação é de ~7,3% a.a. O imóvel no litoral SC com aluguel de temporada pode superar isso.'},{t:'Concordar que renda fixa é melhor agora e sugerir que ele espere os juros caírem',c:false,fb:'Você perdeu a venda sem lutar.'}]},
   {nivel:'★★★★',título:'Cliente que foi mal atendido por outro corretor',desc:'Um cliente chega até você dizendo que foi mal atendido por um colega da mesma imobiliária. Ele está irritado e desconfiante. Como você conduz?',opts:[{t:'Criticar o colega para ganhar a confiança do cliente',c:false,fb:'Nunca critique um colega de trabalho para o cliente. O cliente vai se perguntar o que você fala dele para outros.'},{t:'Assumir a responsabilidade como membro da equipe, pedir desculpas genuínas e mostrar por ações que sua experiência será diferente',c:true,fb:'Gestão de crise de relacionamento correta. Empatia genuína mais responsabilidade mais ação concreta.'},{t:'Dizer que não tem nada a ver com o que aconteceu antes e focar em vender',c:false,fb:'O cliente não quer ouvir isso. Ele quer se sentir ouvido.'}]},
   {nivel:'★★★★',título:'Visita técnica — cliente engenheiro',desc:'Durante uma visita, um cliente com formação em engenharia questiona técnicamente: padrão construtivo, espessura de laje, tipo de revestimento, instalações elétricas. Você não sabe responder com precisão. O que você faz?',opts:[{t:'Improvisar respostas técnicas para não parecer despreparado',c:false,fb:'Um engenheiro vai identificar a imprecisão imédiatamente. Você perde credibilidade de forma irreparável.'},{t:'Reconhecer honestamente que não é o especialista técnico e comprometer-se a trazer as respostas do engenheiro da construtora em até 24h',c:true,fb:'Honestidade inteligente. Assumir os limites e entregar a resposta certa cria mais confiança do que improvisar.'},{t:'Mudar de assunto e falar dos diferenciais de localização e valorização',c:false,fb:'Esquivar da pergunta técnica sem responder é percebido como desvio intencional.'}]},
   {nivel:'★★★★',título:'Cliente com nome negativado',desc:'Um cliente qualificado, com renda compatível, confessa que tem o nome negativado e não sabe se consegue financiar. Como você ajuda sem perder a venda?',opts:[{t:'Dizer que infelizmente não pode ajudar e indicar que limpe o nome antes de voltar',c:false,fb:'Você perdeu um cliente qualificado sem explorar alternativas.'},{t:'Mapear as alternativas: consórcio contemplado, compra com cônjuge sem restrição, imóvel direto com incorporador, ou plano de regularização em 3-6 meses',c:true,fb:'Solução consultiva de alto nível. O cliente que tem restrição mas é ajudado a resolver vira cliente fiel para vida.'},{t:'Tentar vender um imóvel mais barato para evitar financiamento bancário',c:false,fb:'Forçar uma solução sem entender o caso completo pode criar problema jurídico e frustração.'}]},
@@ -1844,8 +1844,8 @@ function renderMkt(){
     + '<div style="display:flex;flex-direction:column;gap:10px">'
     + '<div style="background:var(--navy);border-radius:8px;padding:12px">'
     + '<div style="font-size:.7rem;font-weight:700;color:var(--gold);margin-bottom:6px">CUB/SC — Custo Unitário Básico</div>'
-    + '<div style="display:flex;justify-content:space-between;margin-bottom:4px"><span style="font-size:.8rem;color:var(--dim)">Junho/2026 (Sinduscon SC)</span><span style="font-size:.82rem;font-weight:700;color:var(--white)">R$ 3.096,25/m²</span></div>'
-    + '<div style="font-size:.68rem;color:var(--green)">▲ +1,05% em junho · +2,91% no ano · +5,51% em 12 meses</div>'
+    + '<div style="display:flex;justify-content:space-between;margin-bottom:4px"><span style="font-size:.8rem;color:var(--dim)">Agosto/2026 (Sinduscon SC)</span><span style="font-size:.82rem;font-weight:700;color:var(--white)">R$ 3.151,24/m²</span></div>'
+    + '<div style="font-size:.68rem;color:var(--green)">▲ +0,95% em agosto · +4,60% no ano · SC segue no topo do ranking nacional</div>'
     + '<div style="font-size:.7rem;color:var(--dim);margin-top:6px;line-height:1.6">O CUB é o índice oficial de reajuste de contratos de incorporação imobiliária.</div>'
     + '</div>'
     + '<div style="background:var(--navy);border-radius:8px;padding:12px">'
@@ -1872,13 +1872,13 @@ function renderMkt(){
       }).join('')
     + '</div></div>'
 
-    + '<div class="mkt-crd"><h3>📈 Indicadores Econômicos — Julho/2026</h3>'
+    + '<div class="mkt-crd"><h3>📈 Indicadores Econômicos — Agosto/2026</h3>'
     + [
-        ['Selic (Copom abr/2026)','14,50% a.a.','↓ 2ª queda seguida · próximo Copom 16-17/jun'],
-        ['Próx. Copom (jun/2026)','16-17/jun/2026','Mercado dividido: pausa ou -0,25pp'],
-        ['IPCA acumulado 12m','4,44%','Investidor10 · mai/2026 · acima da meta'],
+        ['Selic (Copom 05/ago)','14,00% a.a.','↓ 4ª queda seguida · próximo Copom 15-16/set'],
+        ['Próx. Copom (set/2026)','15-16/set/2026','Focus já projeta 13,75% até dez/2026'],
+        ['IPCA acumulado 12m','4,64%','IBGE · jun/2026 · acima do teto da meta'],
         ['FGTS — teto MCMV','R$ 1,5 milhão','Habitação popular'],
-        ['CUB SC (jun/2026)','R$ 3.096,25/m²','Sinduscon SC · +1,05% · +5,51% a.a.'],
+        ['CUB SC (ago/2026)','R$ 3.151,24/m²','Sinduscon SC · +0,95% no mês · +4,60% no ano'],
         ['SINAPI SC (mar/2026)','R$ 2.213,57/m²','IBGE/Caixa · +6,71% a.a. · SC lidera BR']
       ].map(function(row){
         return '<div class="macro-row" style="flex-direction:column;align-items:flex-start;padding:10px 0">'
@@ -1892,16 +1892,16 @@ function renderMkt(){
     + '</div>'
 
     + '<div class="mkt-crd"><h3>🌊 Sazonalidade e Estratégia</h3>'
-    + '<p style="font-size:.78rem;color:var(--dim);line-height:1.7">Julho é baixa temporada no litoral, mas alta temporada de negociação. Proprietários mais dispostos a negociar, concorrência menor entre compradores e decisões mais racionais. Na serra catarinense (Urubici, São Joaquim), julho é pico de visitantes com expectativa de neve.</p>'
-    + '<p style="font-size:.78rem;color:var(--gold);margin-top:8px">💡 Julho/2026: inverno é o momento de trabalhar os clientes que viram imóveis no verão e ainda não fecharam. Use o argumento: quem compra agora trava o preço de inverno e valoriza no próximo verão.</p>'
+    + '<p style="font-size:.78rem;color:var(--dim);line-height:1.7">Agosto ainda é baixa temporada no litoral, mas o mercado já começa a se movimentar para a primavera. Incorporadoras aceleram lançamentos e o comprador que aparece agora costuma estar mais decidido — já pesquisou, já visitou, falta só fechar. Na serra catarinense, agosto fecha o pico de inverno com forte procura por imóveis de temporada.</p>'
+    + '<p style="font-size:.78rem;color:var(--gold);margin-top:8px">💡 Agosto/2026: é a reta final para fechar quem visitou no inverno e ainda está decidindo. Argumento: a partir de setembro a procura sobe com a proximidade do verão — quem compra agora ainda pega o preço de baixa temporada.</p>'
     + '</div>'
 
     + '<div class="mkt-crd"><h3>📰 Notícias da Região</h3>'
     + [
-        {d:'06/05/2026',s:'ND Mais',t:'Itapema: alargamento da Meia Praia aprovado por R$ 60 mi — obras iniciam em ago/2026 e devem elevar m² em 30%',u:'https://ndmais.com.br/economia/cidade-aposta-em-megaobra-para-superar-balneario-camboriu-e-assumir-lideranca-do-m%C2%B2-no-pais/'},
-        {d:'03/06/2026',s:'Gaia Group',t:'Copom de junho (16-17/jun): mercado dividido entre pausa e novo corte de 0,25pp na Selic — IPCA acelerou para 4,44%',u:'https://gaiagroup.com.br/faltam-duas-semanas-para-o-copom-de-junho-de-2026-o-que-o-investidor-patrimonial-precisa-decidir-antes-do-dia-17/'},
-        {d:'30/05/2026',s:'Rafael Cassio',t:'Piçarras lidera nova onda de investimentos no litoral norte — apartamentos com vista definitiva para o mar em alta',u:'https://rafaelcassio.com.br/blog/sem-categoria/dia-da-industria-mercado-imobiliario-litoral-norte-sc/'},
-        {d:'02/05/2026',s:'Portas',t:'Balneário Camboriú mantém liderança: m² a R$ 15.030 — 55,8% acima da média nacional de R$ 9.642',u:'https://portas.com.br/noticias/balneario-camboriu-continua-lider-na-valorizacao-imobiliaria/'}
+        {d:'05/08/2026',s:'O Tempo',t:'Copom corta Selic pela 4ª vez seguida — taxa cai para 14,00% a.a. e mercado já projeta 13,75% até dezembro',u:'https://www.otempo.com.br/economia/2026/8/5/copom-reduz-taxa-selic-pela-quarta-vez-em-0-25-p-p'},
+        {d:'20/07/2026',s:'Jornal do Comércio',t:'Piçarras lidera: R$ 862 milhões em imóveis negociados no 1º semestre, à frente de Barra Velha e Penha',u:'https://jornaljc.com.br/economia/2026/balneario-picarras-penha-e-barra-velha-movimentam-r-178-bilhao-em-transacoes-imobiliarias-no-primeiro-semestre/'},
+        {d:'14/07/2026',s:'ND Mais',t:'Itapema amplia vantagem sobre Balneário Camboriú: m² chega a R$ 15.327 — o mais caro do Brasil',u:'https://ndmais.com.br/economia/itapema-amplia-vantagem-sobre-balneario-camboriu-no-metro-quadrado-mais-caro-do-brasil/'},
+        {d:'03/06/2026',s:'ND Mais',t:'Alargamento da Meia Praia em Itapema recebe licença ambiental — obras começam em agosto e podem elevar o m² em mais de 30%',u:'https://ndmais.com.br/economia/itapema-tem-2-trunfos-para-valorizar-mais-apos-ultrapassar-balneario-camboriu/'}
       ].map(function(n){
         return '<div class="news-card" onclick="window.open(\'' + n.u + '\',\'_blank\')" style="margin-bottom:8px">'
           + '<div class="nc-label"><span class="nc-dot"></span>' + n.d + ' · ' + n.s + '</div>'
@@ -2060,27 +2060,27 @@ window.pularDisc = function(){
 var NOTICIAS_TURISMO = [
   {
     cat:'🏔️ Serra Catarinense',
-    título:'Serra Catarinense espera recorde de neve em julho/2026 — imóveis de temporada em Urubici e São Joaquim valorizaram 18%',
-    resumo:'Com o inverno no pico, a serra catarinense concentra turistas de todo o Brasil. Imóveis de temporada têm alta demanda e valorização consistente acima dos 18% ao ano.',
-    fonte:'G1 SC · Junho 2026'
+    título:'Serra Catarinense fecha o inverno de 2026 com recorde de visitantes — imóveis de temporada em Urubici e São Joaquim valorizaram 18%',
+    resumo:'No fim do inverno, a serra catarinense ainda concentra turistas de todo o Brasil. Imóveis de temporada têm alta demanda e valorização consistente acima dos 18% ao ano.',
+    fonte:'G1 SC · Julho 2026'
   },
   {
     cat:'🌊 Litoral Norte',
     título:'Baixa temporada no litoral é alta temporada de negociação — compradores racionais e proprietários dispostos a negociar',
-    resumo:'Julho consolida o litoral norte como destino imobiliário o ano todo. Menos competição entre compradores e negociações mais equilibradas caracterizam o inverno catarinense.',
-    fonte:'Notisul · Junho 2026'
+    resumo:'Agosto consolida o litoral norte como destino imobiliário o ano todo. Menos competição entre compradores e negociações mais equilibradas caracterizam o fim do inverno catarinense.',
+    fonte:'Notisul · Julho 2026'
   },
   {
     cat:'🏆 Alto Padrão',
-    título:'Itapema avança obras de alargamento da Meia Praia — início previsto para agosto e valorização de 30% projetada',
-    resumo:'Com licença ambiental aprovada e licitação em andamento, Itapema se prepara para disputar a liderança do m² mais caro do Brasil com Balneário Camboriú.',
-    fonte:'ND Mais · Maio 2026'
+    título:'Itapema inicia obras de alargamento da Meia Praia em agosto — valorização de mais de 30% projetada para a orla',
+    resumo:'Com a licença ambiental aprovada e a licitação concluída, Itapema começa a megaobra que deve reforçar a liderança do m² mais caro do Brasil frente a Balneário Camboriú.',
+    fonte:'ND Mais · Julho 2026'
   },
   {
     cat:'📈 Expansão',
-    título:'Piçarras lidera nova onda de investimentos no litoral norte — apartamentos com vista definitiva ao mar em forte demanda',
-    resumo:'Com preços mais acessíveis que BC e Itapema e orla em valorização, Piçarras atrai crescente interesse de investidores gaúchos e paranaenses em julho/2026.',
-    fonte:'Rafael Cassio Imóveis · Maio 2026'
+    título:'Piçarras lidera negociações do litoral norte no 1º semestre — R$ 862 milhões em imóveis transacionados',
+    resumo:'Com preços mais acessíveis que BC e Itapema e a orla em valorização, Piçarras atrai crescente interesse de investidores gaúchos e paranaenses em 2026.',
+    fonte:'Jornal do Comércio · Julho 2026'
   },
   {
     cat:'⛵ Porto Belo',
@@ -2943,7 +2943,7 @@ var NOTIF_MSGS = {
     'O litoral SC registra valorização consistente acima de 10% ao ano. Você usou esse argumento hoje?',
     'A sazonalidade favorece negociações entre março e outubro. Você está prospectando os clientes certos agora?',
     'Barra Velhá está em expansão acelerada. Você tem imóveis nessa região no seu portfólio?',
-    'Selic em 14,50% — ciclo de queda em andamento. Copom de junho define o próximo passo. Já ajustou seu argumento sobre financiamento?',
+    'Selic em 14,00% — quarto corte seguido do Copom. Reunião de setembro define o próximo passo. Já ajustou seu argumento sobre financiamento?',
     'O FGTS pode cobrir a entrada. Você já perguntou a todos os seus clientes sobre o saldo deles?'
   ],
   livro: [
