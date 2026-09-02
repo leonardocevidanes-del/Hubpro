@@ -1844,8 +1844,8 @@ function renderMkt(){
     + '<div style="display:flex;flex-direction:column;gap:10px">'
     + '<div style="background:var(--navy);border-radius:8px;padding:12px">'
     + '<div style="font-size:.7rem;font-weight:700;color:var(--gold);margin-bottom:6px">CUB/SC — Custo Unitário Básico</div>'
-    + '<div style="display:flex;justify-content:space-between;margin-bottom:4px"><span style="font-size:.8rem;color:var(--dim)">Agosto/2026 (Sinduscon SC)</span><span style="font-size:.82rem;font-weight:700;color:var(--white)">R$ 3.151,24/m²</span></div>'
-    + '<div style="font-size:.68rem;color:var(--green)">▲ +0,95% em agosto · +4,60% no ano · SC segue no topo do ranking nacional</div>'
+    + '<div style="display:flex;justify-content:space-between;margin-bottom:4px"><span style="font-size:.8rem;color:var(--dim)">Setembro/2026 (Sinduscon SC)</span><span style="font-size:.82rem;font-weight:700;color:var(--white)">R$ 3.158,88/m²</span></div>'
+    + '<div style="font-size:.68rem;color:var(--green)">▲ +0,24% no mês · +4,85% no ano · SC segue no topo do ranking nacional</div>'
     + '<div style="font-size:.7rem;color:var(--dim);margin-top:6px;line-height:1.6">O CUB é o índice oficial de reajuste de contratos de incorporação imobiliária.</div>'
     + '</div>'
     + '<div style="background:var(--navy);border-radius:8px;padding:12px">'
@@ -1872,13 +1872,13 @@ function renderMkt(){
       }).join('')
     + '</div></div>'
 
-    + '<div class="mkt-crd"><h3>📈 Indicadores Econômicos — Agosto/2026</h3>'
+    + '<div class="mkt-crd"><h3>📈 Indicadores Econômicos — Setembro/2026</h3>'
     + [
-        ['Selic (Copom 05/ago)','14,00% a.a.','↓ 4ª queda seguida · próximo Copom 15-16/set'],
-        ['Próx. Copom (set/2026)','15-16/set/2026','Focus já projeta 13,75% até dez/2026'],
-        ['IPCA acumulado 12m','4,64%','IBGE · jun/2026 · acima do teto da meta'],
+        ['Selic (desde 05/ago)','14,00% a.a.','4ª queda seguida · Copom 15-16/set decide'],
+        ['Próx. Copom (set/2026)','15-16/set/2026','Focus descarta pausa: vê 13,75% até dez/2026'],
+        ['IPCA acumulado 12m','4,44%','IBGE · jul/2026 · desacelerou de 4,64% em jun'],
         ['FGTS — teto MCMV','R$ 1,5 milhão','Habitação popular'],
-        ['CUB SC (ago/2026)','R$ 3.151,24/m²','Sinduscon SC · +0,95% no mês · +4,60% no ano'],
+        ['CUB SC (set/2026)','R$ 3.158,88/m²','Sinduscon SC · +0,24% no mês · +4,85% no ano'],
         ['SINAPI SC (mar/2026)','R$ 2.213,57/m²','IBGE/Caixa · +6,71% a.a. · SC lidera BR']
       ].map(function(row){
         return '<div class="macro-row" style="flex-direction:column;align-items:flex-start;padding:10px 0">'
@@ -1892,16 +1892,16 @@ function renderMkt(){
     + '</div>'
 
     + '<div class="mkt-crd"><h3>🌊 Sazonalidade e Estratégia</h3>'
-    + '<p style="font-size:.78rem;color:var(--dim);line-height:1.7">Agosto ainda é baixa temporada no litoral, mas o mercado já começa a se movimentar para a primavera. Incorporadoras aceleram lançamentos e o comprador que aparece agora costuma estar mais decidido — já pesquisou, já visitou, falta só fechar. Na serra catarinense, agosto fecha o pico de inverno com forte procura por imóveis de temporada.</p>'
-    + '<p style="font-size:.78rem;color:var(--gold);margin-top:8px">💡 Agosto/2026: é a reta final para fechar quem visitou no inverno e ainda está decidindo. Argumento: a partir de setembro a procura sobe com a proximidade do verão — quem compra agora ainda pega o preço de baixa temporada.</p>'
+    + '<p style="font-size:.78rem;color:var(--dim);line-height:1.7">Setembro marca a virada: começa a primavera e o litoral sai da baixa temporada. Incorporadoras aceleram lançamentos mirando o verão, visitas aumentam e proprietários já sentem o mercado esquentar — a janela de negociar com folga está se fechando. Na serra catarinense, o movimento se inverte: acaba o pico de inverno e começa a temporada de eventos de primavera.</p>'
+    + '<p style="font-size:.78rem;color:var(--gold);margin-top:8px">💡 Setembro/2026: é o mês de fechar quem ainda está pensando — outubro em diante os preços e a procura só sobem com a proximidade do verão. Argumento: quem compra agora ainda pega o fim do preço de baixa temporada.</p>'
     + '</div>'
 
     + '<div class="mkt-crd"><h3>📰 Notícias da Região</h3>'
     + [
-        {d:'05/08/2026',s:'O Tempo',t:'Copom corta Selic pela 4ª vez seguida — taxa cai para 14,00% a.a. e mercado já projeta 13,75% até dezembro',u:'https://www.otempo.com.br/economia/2026/8/5/copom-reduz-taxa-selic-pela-quarta-vez-em-0-25-p-p'},
-        {d:'20/07/2026',s:'Jornal do Comércio',t:'Piçarras lidera: R$ 862 milhões em imóveis negociados no 1º semestre, à frente de Barra Velha e Penha',u:'https://jornaljc.com.br/economia/2026/balneario-picarras-penha-e-barra-velha-movimentam-r-178-bilhao-em-transacoes-imobiliarias-no-primeiro-semestre/'},
-        {d:'14/07/2026',s:'ND Mais',t:'Itapema amplia vantagem sobre Balneário Camboriú: m² chega a R$ 15.327 — o mais caro do Brasil',u:'https://ndmais.com.br/economia/itapema-amplia-vantagem-sobre-balneario-camboriu-no-metro-quadrado-mais-caro-do-brasil/'},
-        {d:'03/06/2026',s:'ND Mais',t:'Alargamento da Meia Praia em Itapema recebe licença ambiental — obras começam em agosto e podem elevar o m² em mais de 30%',u:'https://ndmais.com.br/economia/itapema-tem-2-trunfos-para-valorizar-mais-apos-ultrapassar-balneario-camboriu/'}
+        {d:'02/09/2026',s:'Página 3',t:'Índice FipeZap de agosto mostra Balneário Camboriú, Itajaí e Itapema com dificuldades — valorização perdeu força frente à alta rentabilidade da renda fixa',u:'https://pagina3.com.br/melhores-imoveis/indice-fipezap-mostra-que-os-mercados-imobiliarios-de-balneario-camboriu-itajai-e-itapema-continuam-com-dificuldades/'},
+        {d:'01/09/2026',s:'Acessa.com',t:'Selic termina 2026 em 13,75%, aponta Focus — mercado descarta pausa em setembro após 4º corte seguido do Copom',u:'https://www.acessa.com/economia/2026/09/338502-selic-no-fim-de-2026-segue-em-1375-aponta-focus.html'},
+        {d:'06/08/2026',s:'Viver em SC',t:'Balneário Piçarras: frente-mar de alto padrão parte de R$ 15.000/m², abaixo de BC e Itapema — único município catarinense com Bandeira Azul em toda a orla',u:'https://viveremsc.com.br/blog/balneario-picarras-2026-frente-mar-ticket-litoral-norte/'},
+        {d:'14/07/2026',s:'ND Mais',t:'Itapema amplia vantagem sobre Balneário Camboriú: m² chega a R$ 15.327 — o mais caro do Brasil',u:'https://ndmais.com.br/economia/itapema-amplia-vantagem-sobre-balneario-camboriu-no-metro-quadrado-mais-caro-do-brasil/'}
       ].map(function(n){
         return '<div class="news-card" onclick="window.open(\'' + n.u + '\',\'_blank\')" style="margin-bottom:8px">'
           + '<div class="nc-label"><span class="nc-dot"></span>' + n.d + ' · ' + n.s + '</div>'
