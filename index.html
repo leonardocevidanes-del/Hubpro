@@ -687,7 +687,7 @@ textarea.ta:focus{border-color:var(--gold)}
 
 <!-- MERCADO -->
 <div id="smercado" class="screen">
-  <div class="phdr"><button class="back" onclick="goSec('home')">←</button><div><h1>Mercado SC</h1><p>Dados Q3/2026</p></div></div>
+  <div class="phdr"><button class="back" onclick="goSec('home')">←</button><div><h1>Mercado SC</h1><p>Dados Q4/2026</p></div></div>
   <div class="mc" id="mkt-content"></div>
 </div>
 
@@ -1285,7 +1285,7 @@ var PIL = [
   {id:'merc',icon:'🏖️',title:'Mercado',sub:'Conheça seu território',
    insights:[
     {t:'Litoral SC — mercado estrutural',d:'SC tem demanda contínua de gaúchos, paranaenses e paulistas. Não é moda — é migração permanente.'},
-    {t:'Selic em queda favorece',d:'Com Selic em 14,00% e quarto corte seguido do Copom, o crédito imobiliário fica mais acessível. Argumento concreto.'},
+    {t:'Selic estável, mas bem abaixo do pico',d:'Selic em 13,75% — 1,25 ponto abaixo dos 15% do início de 2026, após cinco cortes. O crédito imobiliário está mais barato que no começo do ano. Argumento concreto.'},
     {t:'Barra Velhá e Porto Belo',d:'Valorização acima de 25% ao ano. Janela de compra antes da consolidação do mercado.'},
     {t:'Especialização vale mais',d:'Corretor especialista em um produto ou bairro fechá 60% mais rápido que o generalista. Escolhá seu nicho.'}
    ],
@@ -1649,7 +1649,7 @@ window.checkinMeta = window.salvarCheckinMeta;
 // ── SCRIPTS DE OBJEÇÃO ──
 var OBJ = [
   {título:'Preço está alto demais',scripts:{D:'Nessa região, imóveis similares valorizaram acima de 15% nos últimos 12 meses. O preço de hoje é o melhor negócio que você vai fazer — amanhã vai custar mais.',I:'Sabe que eu entendo essa sensação? Mas olhá o que aconteceu com o Carlos, que achava o mesmo — ele comprou, e 2 anos depois me ligou agradecendo porque o imóvel valorizou muito.',S:'Vamos sentar juntos e analisar: o que você está comparando? Cada imóvel tem um contexto diferente, e quero garantir que você tome a melhor decisão.',C:'Vou te mandar uma comparação: 5 imóveis similares na região, com preço por m², tempo no mercado e histórico de valorização. Com esses dados, você avalia com precisão.'}},
-  {título:'Os juros estão muito altos',scripts:{D:'A Selic caiu para 14,00% — quarto corte seguido do Copom, ciclo de queda confirmado. Quem compra agora trava o preço do imóvel. Quando os juros baixarem mais, pode refinanciar.',I:'Os compradores espertos aproveitaram agora porque tinham menos concorrência. Quando os juros caírem de vez, o preço sobe e vai ter fila.',S:'Vamos fazer juntos uma simulação real de financiamento para o seu caso? Assim você vê exatamente quanto seria a parcela e decide com segurança.',C:'Vou te mostrar: custo total do financiamento hoje vs histórico de valorização do imóvel vs rendimento de renda fixa. Os números falam por si.'}},
+  {título:'Os juros estão muito altos',scripts:{D:'A Selic está em 13,75% — já caiu 1,25 ponto em 2026, depois de cinco cortes do Copom. Quem compra agora trava o preço do imóvel. Quando os juros baixarem mais, pode refinanciar.',I:'Os compradores espertos aproveitaram agora porque tinham menos concorrência. Quando os juros caírem de vez, o preço sobe e vai ter fila.',S:'Vamos fazer juntos uma simulação real de financiamento para o seu caso? Assim você vê exatamente quanto seria a parcela e decide com segurança.',C:'Vou te mostrar: custo total do financiamento hoje vs histórico de valorização do imóvel vs rendimento de renda fixa. Os números falam por si.'}},
   {título:'Preciso falar com meu cônjuge',scripts:{D:'Quando você consegue agendar para vocês dois virem juntos? Posso segurar o imóvel por 48 horas.',I:'Que tal vocês dois virem tomar um café comigo? Quando o casal decide junto é mais especial e respondo todas as dúvidas ao mesmo tempo.',S:'Quais são as principais preocupações que ele ou ela pode ter? Assim me preparo para responder da melhor forma quando vocês vierem.',C:'Vou preparar uma apresentação com todos os dados técnicos e simulações para que vocês análisem juntos com calma.'}},
   {título:'Preciso pensar melhor',scripts:{D:'O que específicamente está travando a decisão? Às vezes é uma dúvida concreta que consigo resolver agora mesmo.',I:'O que te encantou no imóvel? E o que está dando aquela sensação de hesitação? Quero entender para te ajudar a se sentir seguro.',S:'Em uma escala de 1 a 10, quanto esse imóvel atende ao que você procura? Isso me ajuda a entender onde focar.',C:'Posso te enviar um documento com específicações técnicas, documentação do imóvel e análise de mercado comparativa.'}},
   {título:'Não é o momento certo',scripts:{D:'Qual seria o momento certo? Porque enquanto você espera, outros compradores estão agindo e o preço continua subindo.',I:'Eu ouço isso com frequência — e depois me ligam dizendo que queriam ter comprado antes. O que está travando o timing?',S:'Qual seria o cenário ideal para você se sentir confortável em avançar? Quero entender o que faria o momento ficar certo.',C:'Quais critérios precisariam estar atendidos? Taxa de juros, entrada, situação profissional? Me diz e te aviso quando esse cenário se apróximar.'}},
@@ -1730,7 +1730,7 @@ var CENS = [
   {nivel:'★★★',título:'Cliente quer esperar os juros baixarem',desc:'Um comprador qualificado, com entrada disponível, diz que prefere esperar a Selic cair antes de financiar. Como você responde sem perder a venda?',opts:[{t:'Concordar e dizer que vai entrar em contato quando os juros melhorarem mais',c:false,fb:'Você abdicou da venda. O cliente vai comprar com outro corretor assim que os juros caírem — ou o preço do imóvel vai subir antes disso.'},{t:'Mostrar que o preço do imóvel sobe enquanto ele espera, e que pode refinanciar quando os juros caírem',c:true,fb:'Raciocínio financeiro completo: o custo de esperar é a valorização perdida. Quem compra agora trava o preço; quando os juros caírem, pode refinanciar.'},{t:'Dizer que os juros não vão cair tão cedo',c:false,fb:'Você não pode prever o futuro — e o cliente sabe disso. Perda de credibilidade imédiata.'}]},
   {nivel:'★★★',título:'Casal indeciso — cônjuge não compareceu',desc:'Um cliente veio sozinho 4 vezes. Está apaixonado pelo imóvel, mas a esposa ainda não viu e é ela quem decide. Você tem apenas mais uma janela. O que você faz?',opts:[{t:'Enviar fotos e vídeos para o cliente encaminhar à esposa',c:false,fb:'Delegar a apresentação para o cliente é a forma mais rápida de perder o controle da negociação.'},{t:'Propor uma visita exclusiva à esposa com experiência personalizada',c:true,fb:'A esposa é a tomadora de decisão real. Criar uma experiência personalizada para ela transforma a dinâmica.'},{t:'Pressionar o cliente a fechar antes sem a esposa',c:false,fb:'Venda sem o cônjuge quase sempre gera cancelamento ou conflito.'}]},
   {nivel:'★★★',título:'Cliente com proposta 20% abaixo — proprietário inflexível',desc:'Um cliente fez uma proposta 20% abaixo do preço. O proprietário disse que não sai por menos de 5% de desconto. A negociação está travada. O que você faz?',opts:[{t:'Dizer ao cliente que o proprietário não aceita e encerrar a negociação',c:false,fb:'Você desistiu antes de tentar. Corretores de elite encontram saídas criativas.'},{t:'Trabalhar dos dois lados: ajudar o cliente a entender o valor real do imóvel e o proprietário a entender o custo de perder um comprador qualificado agora',c:true,fb:'Negociação bilateral é a essência do trabalho do corretor.'},{t:'Dizer ao proprietário que vai perder a venda e aceitar a proposta do cliente',c:false,fb:'Forçar o proprietário viola sua relação de confiança com ele.'}]},
-  {nivel:'★★★★',título:'Investidor comparando retorno com renda fixa',desc:'Um investidor diz: Com a Selic em 14,00%, meu dinheiro rende mais na renda fixa do que em imóvel. Por que eu compraria agora? Como você responde técnicamente?',opts:[{t:'Dizer que imóvel sempre valoriza e que renda fixa é arriscada',c:false,fb:'Mentira técnica. Renda fixa com Selic em 14,00% é segura e líquida. Investidor experiente vai saber.'},{t:'Apresentar o retorno combinado: aluguel por temporada (12-18% a.a.) mais valorização histórica (10-15% a.a.) vs Selic real após IR e inflação',c:true,fb:'O retorno real da Selic após IR (22,5%) e inflação é de ~7,3% a.a. O imóvel no litoral SC com aluguel de temporada pode superar isso.'},{t:'Concordar que renda fixa é melhor agora e sugerir que ele espere os juros caírem',c:false,fb:'Você perdeu a venda sem lutar.'}]},
+  {nivel:'★★★★',título:'Investidor comparando retorno com renda fixa',desc:'Um investidor diz: Com a Selic em 13,75%, meu dinheiro rende mais na renda fixa do que em imóvel. Por que eu compraria agora? Como você responde técnicamente?',opts:[{t:'Dizer que imóvel sempre valoriza e que renda fixa é arriscada',c:false,fb:'Mentira técnica. Renda fixa com Selic em 13,75% é segura e líquida. Investidor experiente vai saber.'},{t:'Apresentar o retorno combinado: aluguel por temporada (12-18% a.a.) mais valorização histórica (10-15% a.a.) vs Selic real após IR e inflação',c:true,fb:'O retorno real da Selic após IR (22,5%) e inflação é de ~5,8% a.a. O imóvel no litoral SC com aluguel de temporada pode superar isso.'},{t:'Concordar que renda fixa é melhor agora e sugerir que ele espere os juros caírem',c:false,fb:'Você perdeu a venda sem lutar.'}]},
   {nivel:'★★★★',título:'Cliente que foi mal atendido por outro corretor',desc:'Um cliente chega até você dizendo que foi mal atendido por um colega da mesma imobiliária. Ele está irritado e desconfiante. Como você conduz?',opts:[{t:'Criticar o colega para ganhar a confiança do cliente',c:false,fb:'Nunca critique um colega de trabalho para o cliente. O cliente vai se perguntar o que você fala dele para outros.'},{t:'Assumir a responsabilidade como membro da equipe, pedir desculpas genuínas e mostrar por ações que sua experiência será diferente',c:true,fb:'Gestão de crise de relacionamento correta. Empatia genuína mais responsabilidade mais ação concreta.'},{t:'Dizer que não tem nada a ver com o que aconteceu antes e focar em vender',c:false,fb:'O cliente não quer ouvir isso. Ele quer se sentir ouvido.'}]},
   {nivel:'★★★★',título:'Visita técnica — cliente engenheiro',desc:'Durante uma visita, um cliente com formação em engenharia questiona técnicamente: padrão construtivo, espessura de laje, tipo de revestimento, instalações elétricas. Você não sabe responder com precisão. O que você faz?',opts:[{t:'Improvisar respostas técnicas para não parecer despreparado',c:false,fb:'Um engenheiro vai identificar a imprecisão imédiatamente. Você perde credibilidade de forma irreparável.'},{t:'Reconhecer honestamente que não é o especialista técnico e comprometer-se a trazer as respostas do engenheiro da construtora em até 24h',c:true,fb:'Honestidade inteligente. Assumir os limites e entregar a resposta certa cria mais confiança do que improvisar.'},{t:'Mudar de assunto e falar dos diferenciais de localização e valorização',c:false,fb:'Esquivar da pergunta técnica sem responder é percebido como desvio intencional.'}]},
   {nivel:'★★★★',título:'Cliente com nome negativado',desc:'Um cliente qualificado, com renda compatível, confessa que tem o nome negativado e não sabe se consegue financiar. Como você ajuda sem perder a venda?',opts:[{t:'Dizer que infelizmente não pode ajudar e indicar que limpe o nome antes de voltar',c:false,fb:'Você perdeu um cliente qualificado sem explorar alternativas.'},{t:'Mapear as alternativas: consórcio contemplado, compra com cônjuge sem restrição, imóvel direto com incorporador, ou plano de regularização em 3-6 meses',c:true,fb:'Solução consultiva de alto nível. O cliente que tem restrição mas é ajudado a resolver vira cliente fiel para vida.'},{t:'Tentar vender um imóvel mais barato para evitar financiamento bancário',c:false,fb:'Forçar uma solução sem entender o caso completo pode criar problema jurídico e frustração.'}]},
@@ -1824,7 +1824,7 @@ window.respSim = function(i){
 // ── MERCADO SC ──
 function renderMkt(){
   var cidades = [
-    {c:'Balneário Camboriú', e:'🏆', t:'Alto Padrão / Luxo', cor:'var(--gold)', p:'Metro quadrado mais caro do Brasil. Perfil: alto padrão, luxo e superluxo. Alta liquidez e alta demanda de compradores nacionais e internacionais. Mercado vertical consolidado.'},
+    {c:'Balneário Camboriú', e:'🏆', t:'Alto Padrão / Luxo', cor:'var(--gold)', p:'Entre os m² mais caros do Brasil (2º no FipeZap de nov/2026, R$ 15.323). Perfil: alto padrão, luxo e superluxo. Alta liquidez e alta demanda de compradores nacionais e internacionais. Mercado vertical consolidado.'},
     {c:'Itapema', e:'⭐', t:'Alto / Médio-Alto', cor:'var(--gold)', p:'Segundo metro quadrado mais caro do litoral SC. Crescimento acelerado de empreendimentos de alto padrão. Forte demanda de Curitiba e SP.'},
     {c:'Itajaí', e:'🏭', t:'Médio-Alto / Comercial', cor:'var(--white)', p:'Maior PIB de SC. Polo logístico e náutico. Forte demanda de executivos e famílias. Mercado misto com residencial, comercial e industrial.'},
     {c:'Balneário Piçarras', e:'📈', t:'Médio Padrão', cor:'var(--white)', p:'Mercado em expansão com preços mais acessíveis que BC e Itapema. Orla com potencial de valorização. Demanda crescente de gaúchos e paranaenses.'},
@@ -1844,14 +1844,14 @@ function renderMkt(){
     + '<div style="display:flex;flex-direction:column;gap:10px">'
     + '<div style="background:var(--navy);border-radius:8px;padding:12px">'
     + '<div style="font-size:.7rem;font-weight:700;color:var(--gold);margin-bottom:6px">CUB/SC — Custo Unitário Básico</div>'
-    + '<div style="display:flex;justify-content:space-between;margin-bottom:4px"><span style="font-size:.8rem;color:var(--dim)">Setembro/2026 (Sinduscon SC)</span><span style="font-size:.82rem;font-weight:700;color:var(--white)">R$ 3.158,88/m²</span></div>'
-    + '<div style="font-size:.68rem;color:var(--green)">▲ +0,24% no mês · +4,85% no ano · SC segue no topo do ranking nacional</div>'
+    + '<div style="display:flex;justify-content:space-between;margin-bottom:4px"><span style="font-size:.8rem;color:var(--dim)">Dezembro/2026 (Sinduscon SC)</span><span style="font-size:.82rem;font-weight:700;color:var(--white)">R$ 3.195,36/m²</span></div>'
+    + '<div style="font-size:.68rem;color:var(--green)">▲ +0,39% no mês · ~+6,1% no ano · SC segue no topo do ranking nacional</div>'
     + '<div style="font-size:.7rem;color:var(--dim);margin-top:6px;line-height:1.6">O CUB é o índice oficial de reajuste de contratos de incorporação imobiliária.</div>'
     + '</div>'
     + '<div style="background:var(--navy);border-radius:8px;padding:12px">'
-    + '<div style="font-size:.7rem;font-weight:700;color:var(--gold);margin-bottom:6px">SINAPI SC — Março/2026</div>'
-    + '<div style="display:flex;justify-content:space-between;margin-bottom:4px"><span style="font-size:.8rem;color:var(--dim)">IBGE/Caixa</span><span style="font-size:.82rem;font-weight:700;color:var(--white)">R$ 2.213,57/m²</span></div>'
-    + '<div style="font-size:.68rem;color:var(--green)">▲ SC lidera o ranking nacional · +6,71% em 12 meses · +0,37% em março</div>'
+    + '<div style="font-size:.7rem;font-weight:700;color:var(--gold);margin-bottom:6px">SINAPI SC — Outubro/2026</div>'
+    + '<div style="display:flex;justify-content:space-between;margin-bottom:4px"><span style="font-size:.8rem;color:var(--dim)">IBGE/Caixa</span><span style="font-size:.82rem;font-weight:700;color:var(--white)">R$ 2.255,42/m²</span></div>'
+    + '<div style="font-size:.68rem;color:var(--green)">▲ SC lidera o ranking nacional · +6,41% em 12 meses · +0,17% em outubro</div>'
     + '</div>'
     + '<div style="background:var(--navy);border-radius:8px;padding:12px">'
     + '<div style="font-size:.7rem;font-weight:700;color:var(--gold);margin-bottom:6px">INCC — Índice Nacional de Custo da Construção</div>'
@@ -1872,14 +1872,14 @@ function renderMkt(){
       }).join('')
     + '</div></div>'
 
-    + '<div class="mkt-crd"><h3>📈 Indicadores Econômicos — Setembro/2026</h3>'
+    + '<div class="mkt-crd"><h3>📈 Indicadores Econômicos — Dezembro/2026</h3>'
     + [
-        ['Selic (desde 05/ago)','14,00% a.a.','4ª queda seguida · Copom 15-16/set decide'],
-        ['Próx. Copom (set/2026)','15-16/set/2026','Focus descarta pausa: vê 13,75% até dez/2026'],
-        ['IPCA acumulado 12m','4,44%','IBGE · jul/2026 · desacelerou de 4,64% em jun'],
+        ['Selic (mantida em 09/dez)','13,75% a.a.','2ª manutenção seguida · após 5 cortes em 2026'],
+        ['Próx. Copom (jan/2027)','26-27/jan/2027','Focus vê 13% no fim de 2027'],
+        ['IPCA acumulado 12m','4,63%','IBGE · out/2026 · acima do teto de 4,5% da meta'],
         ['FGTS — teto MCMV','R$ 1,5 milhão','Habitação popular'],
-        ['CUB SC (set/2026)','R$ 3.158,88/m²','Sinduscon SC · +0,24% no mês · +4,85% no ano'],
-        ['SINAPI SC (mar/2026)','R$ 2.213,57/m²','IBGE/Caixa · +6,71% a.a. · SC lidera BR']
+        ['CUB SC (dez/2026)','R$ 3.195,36/m²','Sinduscon SC · +0,39% no mês · ~+6,1% no ano'],
+        ['SINAPI SC (out/2026)','R$ 2.255,42/m²','IBGE/Caixa · +6,41% em 12m · SC lidera BR']
       ].map(function(row){
         return '<div class="macro-row" style="flex-direction:column;align-items:flex-start;padding:10px 0">'
           + '<div style="display:flex;justify-content:space-between;width:100%">'
@@ -1892,16 +1892,16 @@ function renderMkt(){
     + '</div>'
 
     + '<div class="mkt-crd"><h3>🌊 Sazonalidade e Estratégia</h3>'
-    + '<p style="font-size:.78rem;color:var(--dim);line-height:1.7">Setembro marca a virada: começa a primavera e o litoral sai da baixa temporada. Incorporadoras aceleram lançamentos mirando o verão, visitas aumentam e proprietários já sentem o mercado esquentar — a janela de negociar com folga está se fechando. Na serra catarinense, o movimento se inverte: acaba o pico de inverno e começa a temporada de eventos de primavera.</p>'
-    + '<p style="font-size:.78rem;color:var(--gold);margin-top:8px">💡 Setembro/2026: é o mês de fechar quem ainda está pensando — outubro em diante os preços e a procura só sobem com a proximidade do verão. Argumento: quem compra agora ainda pega o fim do preço de baixa temporada.</p>'
+    + '<p style="font-size:.78rem;color:var(--dim);line-height:1.7">Dezembro abre a alta temporada: o litoral enche de turistas, gaúchos, paranaenses e paulistas chegam para o verão e muita gente decide comprar depois de passar uns dias na praia. Visitas de fim de semana disparam, mas a agenda de cartórios, bancos e construtoras fica curta com o fim de ano e as festas.</p>'
+    + '<p style="font-size:.78rem;color:var(--gold);margin-top:8px">💡 Dezembro/2026: aproveite o fluxo para captar contatos — quem visita agora compra em janeiro e fevereiro. Deixe propostas e documentação adiantadas antes das festas de fim de ano. Argumento: o veranista que se apaixona pelo imóvel na temporada é o comprador mais motivado do ano.</p>'
     + '</div>'
 
     + '<div class="mkt-crd"><h3>📰 Notícias da Região</h3>'
     + [
-        {d:'02/09/2026',s:'Página 3',t:'Índice FipeZap de agosto mostra Balneário Camboriú, Itajaí e Itapema com dificuldades — valorização perdeu força frente à alta rentabilidade da renda fixa',u:'https://pagina3.com.br/melhores-imoveis/indice-fipezap-mostra-que-os-mercados-imobiliarios-de-balneario-camboriu-itajai-e-itapema-continuam-com-dificuldades/'},
-        {d:'01/09/2026',s:'Acessa.com',t:'Selic termina 2026 em 13,75%, aponta Focus — mercado descarta pausa em setembro após 4º corte seguido do Copom',u:'https://www.acessa.com/economia/2026/09/338502-selic-no-fim-de-2026-segue-em-1375-aponta-focus.html'},
-        {d:'06/08/2026',s:'Viver em SC',t:'Balneário Piçarras: frente-mar de alto padrão parte de R$ 15.000/m², abaixo de BC e Itapema — único município catarinense com Bandeira Azul em toda a orla',u:'https://viveremsc.com.br/blog/balneario-picarras-2026-frente-mar-ticket-litoral-norte/'},
-        {d:'14/07/2026',s:'ND Mais',t:'Itapema amplia vantagem sobre Balneário Camboriú: m² chega a R$ 15.327 — o mais caro do Brasil',u:'https://ndmais.com.br/economia/itapema-amplia-vantagem-sobre-balneario-camboriu-no-metro-quadrado-mais-caro-do-brasil/'}
+        {d:'09/12/2026',s:'O Tempo',t:'Na última reunião do ano, Copom mantém Selic em 13,75% — segunda manutenção seguida, após cinco cortes em 2026',u:'https://www.otempo.com.br/economia/2026/12/9/em-ultima-reuniao-do-ano-copom-mantem-taxa-selic-em-13-75'},
+        {d:'06/12/2026',s:'Diarinho',t:'FipeZap de novembro: Itajaí sobe 0,12% e tem o 5º m² mais caro do país, enquanto BC e Itapema dão sinais de estabilização',u:'https://diarinho.net/materia/677579/Itajai-tem-alta-no-preco-dos-imoveis'},
+        {d:'03/12/2026',s:'NSC Total',t:'Terreno de 143 mil m² na divisa entre Balneário Camboriú e Itapema é anunciado por R$ 1 bilhão',u:'https://www.nsctotal.com.br/infraestrutura/bc-ou-itapema-terreno-a-venda-por-r-1-bilhao-tem-area-de-mata-e-vista-para-o-mar-nas-duas-cidades-badaladas-de-sc'},
+        {d:'09/11/2026',s:'Folha do Estado SC',t:'Procura por imóveis em Balneário Camboriú cresce cerca de 30% após as eleições, mesmo com leve queda nos preços',u:'https://folhadoestadosc.com.br/mercado-imobiliario-balneario-camboriu/'}
       ].map(function(n){
         return '<div class="news-card" onclick="window.open(\'' + n.u + '\',\'_blank\')" style="margin-bottom:8px">'
           + '<div class="nc-label"><span class="nc-dot"></span>' + n.d + ' · ' + n.s + '</div>'
@@ -2943,7 +2943,7 @@ var NOTIF_MSGS = {
     'O litoral SC registra valorização consistente acima de 10% ao ano. Você usou esse argumento hoje?',
     'A sazonalidade favorece negociações entre março e outubro. Você está prospectando os clientes certos agora?',
     'Barra Velhá está em expansão acelerada. Você tem imóveis nessa região no seu portfólio?',
-    'Selic em 14,00% — quarto corte seguido do Copom. Reunião de setembro define o próximo passo. Já ajustou seu argumento sobre financiamento?',
+    'Selic em 13,75% — Copom manteve em dezembro e só volta a decidir no fim de janeiro. Já ajustou seu argumento sobre financiamento?',
     'O FGTS pode cobrir a entrada. Você já perguntou a todos os seus clientes sobre o saldo deles?'
   ],
   livro: [
